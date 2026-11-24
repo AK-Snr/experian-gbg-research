@@ -1,0 +1,41 @@
+# Experian / GBG research
+
+Private archive of existing user research files. Archived on 24 November 2026.
+
+Combined Experian / GBG hypothetical M&A research, valuation models, presentations and supporting notes. No separate standalone Experian or GBG report was located.
+
+## Contents
+
+`reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
+
+Original files were copied byte for byte, with duplicate content omitted. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
+
+## Access and ownership
+
+Keep this repository private. Do not publish these reports, models, source material or proprietary methods. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
+
+## Files
+
+- [reports/Experian_GBG_Board_Pitch.pdf](reports/Experian_GBG_Board_Pitch.pdf)
+- [reports/Experian_GBG_Board_Pitch.pptx](reports/Experian_GBG_Board_Pitch.pptx)
+- [reports/Experian_GBG_Briefing_Notes.docx](reports/Experian_GBG_Briefing_Notes.docx)
+- [reports/Experian_GBG_Briefing_Notes.pdf](reports/Experian_GBG_Briefing_Notes.pdf)
+- [reports/Experian_GBG_Computational_Review.pdf](reports/Experian_GBG_Computational_Review.pdf)
+- [reports/Experian_GBG_Executive_Briefing.pdf](reports/Experian_GBG_Executive_Briefing.pdf)
+- [reports/Experian_GBG_Executive_Briefing.pptx](reports/Experian_GBG_Executive_Briefing.pptx)
+- [reports/Experian_GBG_Investment_Memorandum.docx](reports/Experian_GBG_Investment_Memorandum.docx)
+- [reports/Experian_GBG_Investment_Memorandum.pdf](reports/Experian_GBG_Investment_Memorandum.pdf)
+- [reports/Experian_GBG_MA_Model.xlsx](reports/Experian_GBG_MA_Model.xlsx)
+- [reports/Experian_GBG_Research_Register.xlsx](reports/Experian_GBG_Research_Register.xlsx)
+- [reports/Experian_GBG_Technical_Appendix.pdf](reports/Experian_GBG_Technical_Appendix.pdf)
+- [versions/2026-11-02/01_Experian_GBG_Main_Pitch.pptx](versions/2026-11-02/01_Experian_GBG_Main_Pitch.pptx)
+- [versions/2026-11-02/02_Experian_GBG_Main_Pitch.pdf](versions/2026-11-02/02_Experian_GBG_Main_Pitch.pdf)
+- [versions/2026-11-02/03_Experian_GBG_MA_Model.xlsx](versions/2026-11-02/03_Experian_GBG_MA_Model.xlsx)
+- [versions/2026-11-02/04_Experian_GBG_Investment_Memo.docx](versions/2026-11-02/04_Experian_GBG_Investment_Memo.docx)
+- [versions/2026-11-02/05_Experian_GBG_Investment_Memo.pdf](versions/2026-11-02/05_Experian_GBG_Investment_Memo.pdf)
+- [versions/2026-11-02/06_Experian_GBG_Research_Register.xlsx](versions/2026-11-02/06_Experian_GBG_Research_Register.xlsx)
+- [versions/2026-11-02/07_Experian_GBG_Model_Audit.pdf](versions/2026-11-02/07_Experian_GBG_Model_Audit.pdf)
+- [versions/2026-11-02/08_Experian_GBG_Technical_Appendix.pdf](versions/2026-11-02/08_Experian_GBG_Technical_Appendix.pdf)
+- [versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx](versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx)
+- [versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx](versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx)
+- [versions/2026-11-02/11_Experian_GBG_Project_README.md](versions/2026-11-02/11_Experian_GBG_Project_README.md)

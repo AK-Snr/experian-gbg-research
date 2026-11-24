@@ -1,0 +1,117 @@
+[
+  {
+    "path": "reports/Experian_GBG_Board_Pitch.pdf",
+    "sha256": "2257ea8a82c3488c518e800a34dd551dfce57f5b0d06b5fefb3b0d8e83727fa3",
+    "size": 735280
+  },
+  {
+    "path": "reports/Experian_GBG_Board_Pitch.pptx",
+    "sha256": "3c8991c547955d2ec79f5695df781d7ba131f166dba2eb7f8bf8155208dda012",
+    "size": 199051
+  },
+  {
+    "path": "reports/Experian_GBG_Briefing_Notes.docx",
+    "sha256": "088b915d33420f2f1527aaf52cca0c9a2cf9af5bb21d3f19f1262f57c973ae6b",
+    "size": 51192
+  },
+  {
+    "path": "reports/Experian_GBG_Briefing_Notes.pdf",
+    "sha256": "4138c92aa35eddde97d60b2505445a1bf2dc1bf38ad63013c6ac4c2675442d9d",
+    "size": 194872
+  },
+  {
+    "path": "reports/Experian_GBG_Computational_Review.pdf",
+    "sha256": "a3607dd26a9bb610692102ce6e4c74cfddb6f8e9b6f3eca7d51da6e3242d583c",
+    "size": 138981
+  },
+  {
+    "path": "reports/Experian_GBG_Executive_Briefing.pdf",
+    "sha256": "ebebf4371bf413b15eb1f9725a244df02f6a577a252b057c874f0eb3e31337c3",
+    "size": 334536
+  },
+  {
+    "path": "reports/Experian_GBG_Executive_Briefing.pptx",
+    "sha256": "0ebe41a42b817974dca8e7c3353fd7926bcf3ba289c6a132c634346c5c152a81",
+    "size": 77728
+  },
+  {
+    "path": "reports/Experian_GBG_Investment_Memorandum.docx",
+    "sha256": "0c2ccdf978c80f7cbc202808a809e26709f0306dc1530e5a620256166c246e52",
+    "size": 60481
+  },
+  {
+    "path": "reports/Experian_GBG_Investment_Memorandum.pdf",
+    "sha256": "758c66a34f40d053ef7d95dc467fc728170771ee839089d12358bef41444e351",
+    "size": 416028
+  },
+  {
+    "path": "reports/Experian_GBG_MA_Model.xlsx",
+    "sha256": "12103b9e6b3d16a3335fb7eff429d51b34566cb7ede66c92815b08cc9f023754",
+    "size": 99488
+  },
+  {
+    "path": "reports/Experian_GBG_Research_Register.xlsx",
+    "sha256": "06c12480e2348274926bac702a20bcc749f293f0bf72f8ade4f7738aa7e7bdc8",
+    "size": 51857
+  },
+  {
+    "path": "reports/Experian_GBG_Technical_Appendix.pdf",
+    "sha256": "21d5386caa62f2d675ac5a0aab4e7d40e84250da08fd889ae580e533ddcecbe8",
+    "size": 284833
+  },
+  {
+    "path": "versions/2026-11-02/01_Experian_GBG_Main_Pitch.pptx",
+    "sha256": "f2498c9721f1a462fb55902fed0c251208e4fd704b0bb54cd312d4d24b2f8735",
+    "size": 179625
+  },
+  {
+    "path": "versions/2026-11-02/02_Experian_GBG_Main_Pitch.pdf",
+    "sha256": "a23b7e35991476c5e0be4b9f880d1fde2a34d6848829aaaad7c597a376d1159c",
+    "size": 552058
+  },
+  {
+    "path": "versions/2026-11-02/03_Experian_GBG_MA_Model.xlsx",
+    "sha256": "58b5f61ebb09884b1cf5d00b6372acce6538681b0f63b18716b3e7cebc71e479",
+    "size": 95712
+  },
+  {
+    "path": "versions/2026-11-02/04_Experian_GBG_Investment_Memo.docx",
+    "sha256": "d7e44433569127582eb73a34baaa89f8e86ff2255a7d264768d68b1e9ca1d1ad",
+    "size": 55116
+  },
+  {
+    "path": "versions/2026-11-02/05_Experian_GBG_Investment_Memo.pdf",
+    "sha256": "fe8325d0500c0f038ff86476eb673e0892ec6ea8cbbf4f5a47fc740e4228df08",
+    "size": 303460
+  },
+  {
+    "path": "versions/2026-11-02/06_Experian_GBG_Research_Register.xlsx",
+    "sha256": "85c08936f225c8f6893f370907bd6facdd53bfcf9073e53430092bad22a96fc8",
+    "size": 51294
+  },
+  {
+    "path": "versions/2026-11-02/07_Experian_GBG_Model_Audit.pdf",
+    "sha256": "62bb878b22ea038c461c346939ccd703bab799c683995bb8f3f578d5f275572e",
+    "size": 74127
+  },
+  {
+    "path": "versions/2026-11-02/08_Experian_GBG_Technical_Appendix.pdf",
+    "sha256": "d3768e5fcd5df68424a5971cd53f390272b77da3b297073309d83b5fb3faf7bf",
+    "size": 208285
+  },
+  {
+    "path": "versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx",
+    "sha256": "47f8c75b71a3a131745cb58a09d0a0b716942bb9035851d75f5f71131df645cd",
+    "size": 73823
+  },
+  {
+    "path": "versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx",
+    "sha256": "9246f6d71ca7ab2e14559393a997905cb29829ec82e089120b6116c1a161f7c0",
+    "size": 52597
+  },
+  {
+    "path": "versions/2026-11-02/11_Experian_GBG_Project_README.md",
+    "sha256": "5ba03a807d2451a614c879f150854c9e5a7262d475d10e98959cfcd090075dc0",
+    "size": 8836
+  }
+]

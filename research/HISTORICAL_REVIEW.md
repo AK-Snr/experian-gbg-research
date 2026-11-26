@@ -15,3 +15,18 @@ Explain the walk-away price methodology, distinction between accounting accretio
 The repository inventory, original root README, archive manifest and accessible historical narrative were inspected in the initial review. Full original workbook formula-level verification, complete binary report and presentation inspection, and cross-document reconciliation have not been completed. The initial connector requests for binary content failed. No independent professional certification is represented. No final quality score has been assigned. Historical financial figures are preserved, not declared independently correct.
 
 The previously proposed November refresh is withdrawn from the active branch tree under the owner's instruction. All original research artifacts and the original archive manifest remain unchanged. Git history preserves the prior draft for traceability.
+
+## Read-only workbook structural inspection — 26 November 2026
+
+Original workbook bytes were retrieved via the authenticated GitHub contents interface at the audited starting commit. The ZIP central directory was parsed, stored/DEFLATE members decoded and each member CRC-32 and uncompressed length checked. Workbook relationship targets were resolved and worksheet XML inspected for formula elements, stored result values, cached error cells and literal broken-reference tokens. Namespaced worksheet tags were included. No workbook was modified or exported.
+
+| File | Git blob SHA | Worksheets | Formula cells |
+|---|---|---:|---:|
+| `reports/Experian_GBG_MA_Model.xlsx` | `01552b90be43a464f24b33f1dfa4b0ee4f43691d` | 28 | 1280 |
+| `versions/2026-11-02/03_Experian_GBG_MA_Model.xlsx` | `dc6b58320248616e1ef3d925460eea271f9d10f4` | 28 | 1280 |
+
+For both inspected workbooks: all ZIP member checks passed; every detected formula cell contained a nonempty stored result; no cached error-typed cells, literal `#REF!` formula tokens, external workbook-link XML parts or embedded VBA project were detected. Workbook calculation metadata requests full calculation on load. These are structural checks, not a calculation-engine run, Excel compatibility certification, source reconciliation, circularity proof or independent validation of inputs, forecasts or valuation. Counts refer to formula-bearing cells, not unique formulas. Cached values can be stale or incorrect.
+
+Both editions contain 1,280 formula cells. The historical project README identifies static scenario snapshots (Scenarios rows 26–41) feeding the weighted result at C45; this remains a priority for scenario-refresh testing, not a finding of a numerical error.
+
+Remaining: fresh recalculation in a supported spreadsheet engine; cell-level formula and scenario checks; historical primary-source validation; cross-deliverable reconciliation; complete publication and confidentiality review. Any numerical discrepancy must be recorded separately without modifying the original figures.

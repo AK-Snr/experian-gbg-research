@@ -1,23 +1,23 @@
 [
   {
     "path": "reports/Experian_GBG_Board_Pitch.pdf",
-    "sha256": "2257ea8a82c3488c518e800a34dd551dfce57f5b0d06b5fefb3b0d8e83727fa3",
-    "size": 735280
+    "sha256": "13e4ba602c40a7a3754617c200c539f543524bb5504a03c8935cba97f463a0bb",
+    "size": 709278
   },
   {
     "path": "reports/Experian_GBG_Board_Pitch.pptx",
-    "sha256": "3c8991c547955d2ec79f5695df781d7ba131f166dba2eb7f8bf8155208dda012",
-    "size": 199051
+    "sha256": "bb8ab6e5d21130892e043be2de1e8132469c340aa1c18db691b2fdb952ea7e2b",
+    "size": 197378
   },
   {
     "path": "reports/Experian_GBG_Briefing_Notes.docx",
-    "sha256": "088b915d33420f2f1527aaf52cca0c9a2cf9af5bb21d3f19f1262f57c973ae6b",
-    "size": 51192
+    "sha256": "385db849096e086f4ec2f6aeeea3008a07dafc91658d5270c64e1377eca68649",
+    "size": 51178
   },
   {
     "path": "reports/Experian_GBG_Briefing_Notes.pdf",
-    "sha256": "4138c92aa35eddde97d60b2505445a1bf2dc1bf38ad63013c6ac4c2675442d9d",
-    "size": 194872
+    "sha256": "8d7f7285b175052e3ca468a4700432adfbfdd8ff0f6db4588fd2a57573fce25a",
+    "size": 195661
   },
   {
     "path": "reports/Experian_GBG_Computational_Review.pdf",
@@ -26,23 +26,23 @@
   },
   {
     "path": "reports/Experian_GBG_Executive_Briefing.pdf",
-    "sha256": "ebebf4371bf413b15eb1f9725a244df02f6a577a252b057c874f0eb3e31337c3",
-    "size": 334536
+    "sha256": "586f11cd01a33e7ef2b0944e2e334ce2e3a3185244714c2f1bdc80a9c6478028",
+    "size": 317625
   },
   {
     "path": "reports/Experian_GBG_Executive_Briefing.pptx",
-    "sha256": "0ebe41a42b817974dca8e7c3353fd7926bcf3ba289c6a132c634346c5c152a81",
-    "size": 77728
+    "sha256": "54863b46e48858af2eceab4d60c09fb828c470d8f00473240f71973673daf470",
+    "size": 76639
   },
   {
     "path": "reports/Experian_GBG_Investment_Memorandum.docx",
-    "sha256": "0c2ccdf978c80f7cbc202808a809e26709f0306dc1530e5a620256166c246e52",
-    "size": 60481
+    "sha256": "8e62032c4cbfbfc7a8dccbe3e666c43001b99683bdf4c465b7a7f7d20fd8c24e",
+    "size": 61384
   },
   {
     "path": "reports/Experian_GBG_Investment_Memorandum.pdf",
-    "sha256": "758c66a34f40d053ef7d95dc467fc728170771ee839089d12358bef41444e351",
-    "size": 416028
+    "sha256": "602bb1f3b191d5e1d3310c19ea3fdf15c40dbd6612d78e43d2ccac8ec32f0f86",
+    "size": 411817
   },
   {
     "path": "reports/Experian_GBG_MA_Model.xlsx",

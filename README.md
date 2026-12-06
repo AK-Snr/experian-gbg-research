@@ -10,6 +10,10 @@ Combined Experian / GBG hypothetical M&A research, valuation models, presentatio
 
 Current report and presentation files were reformatted on 27 November 2026. Financial assumptions retain their original research dates. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
 
+## Historical research review
+
+- [Audit scope and quality review](research/HISTORICAL_REVIEW.md) — applies to the archived revision identified in the review, not the later reformatted edition.
+
 ## Access and ownership
 
 The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.

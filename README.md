@@ -1,20 +1,24 @@
-# Experian–GBG | Hypothetical M&A advisory research
+# Experian / GBG research
 
-Evaluate the strategic fit, financing, acquisition economics and capital allocation implications of a hypothetical acquisition of GB Group by Experian.
+Public archive of existing user research files. Published with the owner’s explicit authorisation on 24 November 2026. Archived on 24 November 2026.
 
-## Research scope
+Combined Experian / GBG hypothetical M&A research, valuation models, presentations and supporting notes. No separate standalone Experian or GBG report was located.
 
-Standalone valuation, purchase accounting, sources and uses, synergy economics, accretion/dilution, ROIC, transaction risk, financing alternatives and the no-deal case.
+## Contents
 
-**Information date:** 12 October 2026 (historical source edition). This is a historical research case study, not a current investment recommendation. Original reported financial figures, forecast assumptions, valuations and conclusions are preserved. Different archived editions may contain different assumptions; review each on its own terms.
+`reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
 
-## Review the project
+Current report and presentation files were reformatted on 27 November 2026. Financial assumptions retain their original research dates. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
 
-- [Historical research narrative](versions/2026-11-02/11_Experian_GBG_Project_README.md) — original analytical framework and assumptions.
-- [Audit scope and quality review](research/HISTORICAL_REVIEW.md) — review boundaries and outstanding checks.
-- [Original archive manifest](ARCHIVE_MANIFEST.json) — recorded original file hashes and sizes.
+## Historical research review
 
-## Original deliverables
+- [Audit scope and quality review](research/HISTORICAL_REVIEW.md) — applies to the archived revision identified in the review, not the later reformatted edition.
+
+## Access and ownership
+
+The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
+
+## Files
 
 - [reports/Experian_GBG_Board_Pitch.pdf](reports/Experian_GBG_Board_Pitch.pdf)
 - [reports/Experian_GBG_Board_Pitch.pptx](reports/Experian_GBG_Board_Pitch.pptx)
@@ -39,7 +43,3 @@ Standalone valuation, purchase accounting, sources and uses, synergy economics, 
 - [versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx](versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx)
 - [versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx](versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx)
 - [versions/2026-11-02/11_Experian_GBG_Project_README.md](versions/2026-11-02/11_Experian_GBG_Project_README.md)
-
-## Research integrity
-
-The archived files remain unchanged. Any potential factual, methodological or arithmetic discrepancy identified in an audit must be recorded with its original value, evidence, location and impact; numerical corrections require separate owner approval. This is independent research, not investment advice, a live client mandate, or institutional endorsement. No open-source licence is granted by this documentation. Third-party rights remain applicable.

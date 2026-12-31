@@ -1,41 +1,30 @@
-# Experian / GBG research
+# Experian / GB Group: hypothetical M&A case study
 
-Public archive of existing user research files. Published with the owner’s explicit authorisation on 24 November 2026. Archived on 24 November 2026.
+**Ahmet Kayra Sener | October 2026**
 
-Combined Experian / GBG hypothetical M&A research, valuation models, presentations and supporting notes. No separate standalone Experian or GBG report was located.
+Should Experian buy GB Group? I recommend a conditional 185p-per-share offer with a 205p ceiling, valuing the deal at £482m. The base case creates £150.7m of value, and the downside case loses £79.5m.
 
-## Contents
+## Key numbers
 
-`reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
+| | |
+|---|---|
+| Indicative offer / bid ceiling | 185p / 205p per share |
+| Enterprise value at completion | £482.0m |
+| Year-three ROIC vs WACC | 11.6% vs 10.54% |
+| Base-case acquisition NPV | £150.7m |
+| Combined-downside NPV | −£79.5m |
 
-Current report and presentation files were reformatted on 27 November 2026. Financial assumptions retain their original research dates. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
+## Main files
 
-## Access and ownership
+- [Board pitch (PDF, 38 slides)](reports/Experian_GBG_Board_Pitch.pdf)
+- [Investment memorandum (PDF, 12 pages)](reports/Experian_GBG_Investment_Memorandum.pdf)
+- [M&A model (Excel, 28 sheets)](reports/Experian_GBG_MA_Model.xlsx)
+- [Technical appendix (PDF)](reports/Experian_GBG_Technical_Appendix.pdf)
 
-The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
+Editable versions and supporting files are in [`reports/`](reports/).
 
-## Files
+## Important information
 
-- [reports/Experian_GBG_Board_Pitch.pdf](reports/Experian_GBG_Board_Pitch.pdf)
-- [reports/Experian_GBG_Board_Pitch.pptx](reports/Experian_GBG_Board_Pitch.pptx)
-- [reports/Experian_GBG_Briefing_Notes.docx](reports/Experian_GBG_Briefing_Notes.docx)
-- [reports/Experian_GBG_Briefing_Notes.pdf](reports/Experian_GBG_Briefing_Notes.pdf)
-- [reports/Experian_GBG_Computational_Review.pdf](reports/Experian_GBG_Computational_Review.pdf)
-- [reports/Experian_GBG_Executive_Briefing.pdf](reports/Experian_GBG_Executive_Briefing.pdf)
-- [reports/Experian_GBG_Executive_Briefing.pptx](reports/Experian_GBG_Executive_Briefing.pptx)
-- [reports/Experian_GBG_Investment_Memorandum.docx](reports/Experian_GBG_Investment_Memorandum.docx)
-- [reports/Experian_GBG_Investment_Memorandum.pdf](reports/Experian_GBG_Investment_Memorandum.pdf)
-- [reports/Experian_GBG_MA_Model.xlsx](reports/Experian_GBG_MA_Model.xlsx)
-- [reports/Experian_GBG_Research_Register.xlsx](reports/Experian_GBG_Research_Register.xlsx)
-- [reports/Experian_GBG_Technical_Appendix.pdf](reports/Experian_GBG_Technical_Appendix.pdf)
-- [versions/2026-11-02/01_Experian_GBG_Main_Pitch.pptx](versions/2026-11-02/01_Experian_GBG_Main_Pitch.pptx)
-- [versions/2026-11-02/02_Experian_GBG_Main_Pitch.pdf](versions/2026-11-02/02_Experian_GBG_Main_Pitch.pdf)
-- [versions/2026-11-02/03_Experian_GBG_MA_Model.xlsx](versions/2026-11-02/03_Experian_GBG_MA_Model.xlsx)
-- [versions/2026-11-02/04_Experian_GBG_Investment_Memo.docx](versions/2026-11-02/04_Experian_GBG_Investment_Memo.docx)
-- [versions/2026-11-02/05_Experian_GBG_Investment_Memo.pdf](versions/2026-11-02/05_Experian_GBG_Investment_Memo.pdf)
-- [versions/2026-11-02/06_Experian_GBG_Research_Register.xlsx](versions/2026-11-02/06_Experian_GBG_Research_Register.xlsx)
-- [versions/2026-11-02/07_Experian_GBG_Model_Audit.pdf](versions/2026-11-02/07_Experian_GBG_Model_Audit.pdf)
-- [versions/2026-11-02/08_Experian_GBG_Technical_Appendix.pdf](versions/2026-11-02/08_Experian_GBG_Technical_Appendix.pdf)
-- [versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx](versions/2026-11-02/09_Experian_GBG_Executive_Presentation.pptx)
-- [versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx](versions/2026-11-02/10_Experian_GBG_Presentation_Defence.docx)
-- [versions/2026-11-02/11_Experian_GBG_Project_README.md](versions/2026-11-02/11_Experian_GBG_Project_README.md)
+Hypothetical exercise using public information as of 12 October 2026. Not investment advice, and not connected to or endorsed by Experian or GB Group.
+
+© 2026 Ahmet Kayra Sener. All rights reserved in the author's original work. Third-party data remain subject to their owners' terms.
